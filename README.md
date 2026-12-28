@@ -4,6 +4,14 @@ ANP numerical project · 1+1 dimensional quenched Edwards–Wilkinson dynamics
 
 **First question.** How can we distinguish genuine pinning from a very slow transient in a finite simulation? A flat line can move at first on either side of the threshold. Compare the time evolution of speed, width and spatial correlations before deciding which regime a run reaches.
 
+## First numerical results
+
+The longest relaxation runs give a **finite-time threshold near 0.895** for unit-strength uniform random-field disorder. The [experiment notes](relaxation/README.md) include uncertainties, convergence checks and commands.
+
+[Figure collection](figures/depinning-figures.pdf) · [Animation](figures/motion.mp4) · [Per-sample data and CSV summaries](results/)
+
+![One interface under three different driving forces](figures/01_motion.png)
+
 ## Start here
 
 - [Research plan and validation record](docs/plan.md)
@@ -12,7 +20,7 @@ ANP numerical project · 1+1 dimensional quenched Edwards–Wilkinson dynamics
 
 ## Reproduce the checks
 
-From the repository root in a Python environment, run
+For the complete test suite use a C compiler and Python on Linux or macOS. From the repository root, run
 
 ```sh
 python -m pip install -r requirements.txt
@@ -24,7 +32,7 @@ Tested with Python 3.12.16 and NumPy 2.3.5. The checks use small arrays and do n
 
 ## Current scope
 
-The repository includes quenched random-field and random-bond media, a deterministic Euler step, single-sample diagnostics and a short-time validation experiment. No depinning threshold or critical exponent has been measured. Each additional experiment should have a reproducible command and a concise record of what was tested, including inconclusive results.
+The repository includes quenched random-field and random-bond media, a deterministic Euler step, single-sample diagnostics and a short-time validation experiment. The first scans measure finite-time behaviour. The thermodynamic limit and asymptotic exponents remain open. Each additional experiment should have a reproducible command and a concise record of what was tested, including inconclusive results.
 
 ## Minimal example
 
