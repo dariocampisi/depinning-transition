@@ -4,6 +4,14 @@ ANP numerical project · 1+1 dimensional quenched Edwards–Wilkinson dynamics
 
 **First question.** How can we distinguish genuine pinning from a very slow transient in a finite simulation? A flat line can move at first on either side of the threshold. Compare the time evolution of speed, width and spatial correlations before deciding which regime a run reaches.
 
+## Series 02 · Does the shape of the disorder matter?
+
+At matched force variance, the estimated depinning threshold rises from **0.8955 to 0.9534** when we switch from uniform to Gaussian force knots. The geometry scales similarly in the two media. The estimates use 8,192 sites and observation times up to 16,384. Finite-time effects remain visible.
+
+[Results and reproduction instructions](scaling/README.md) · [Six captioned figures](figures02/scaling-figures.pdf) · [Individual PDF, SVG and PNG plots](figures02/) · [Ensembles and fits](data02/)
+
+![Finite-time thresholds and scaling at six times](figures02/10_summary.png)
+
 ## First numerical results
 
 The longest relaxation runs give a **finite-time threshold near 0.895** for unit-strength uniform random-field disorder. The [experiment notes](relaxation/README.md) include uncertainties, convergence checks and commands.
